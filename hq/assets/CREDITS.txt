@@ -1,0 +1,4 @@
+Blue Ocean Harbor assets.
+city/: KayKit City Builder by Kay Lousberg (CC0).
+people/: Kenney Mini Characters (CC0).
+boats/: Kenney Watercraft Pack (CC0).
